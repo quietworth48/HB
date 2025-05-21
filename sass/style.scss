@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Iso&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Iso&family=Rubik+Wet+Paint&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&family=Rubik+Iso&family=Rubik+Wet+Paint&display=swap');
+
+html, body {
+    background-color: #030514;
+    font-family: "Poppins", sans-serif;
+    height: 100%;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.surprise {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 35%;
+}
+
+article {
+    display: none;
+    position: fixed;
+    z-index: 9;
+    top: 185px;
+    right: -140px;
+    transform: rotate(90deg);
+    animation-name: appear;
+    animation-duration: 10s;
+    iframe {
+        border-radius: 23px;
+        width: 450px;
+        height: 123px;
+    }
+}
+
+#circle {
+    background-color: #fff;
+    color: #030514;
+    width: 478px;
+    height: 478px;
+    border-radius: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    // border: 20px;
+    // border-color: linear-gradient(to right, red, orange, yellow, green, cyan, blue, violet);
+    p {
+        font-family: "Poppins", sans-serif;
+        font-weight: 300;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+    #img_person {
+        width: 460px;
+        height: 460px;
+        border-radius: 100%;
+    }
+    h2 {
+        font-family: "Rubik Wet Paint", serif;
+        font-weight: 400;
+        font-size: 32px;
+    }
+    #username {
+        margin-bottom: 10px;
+        color: #fff;
+        background-color: #030514;
+        height: 44px;
+        width: 300px;
+        padding: 15px;
+        border-radius: 24px;
+        font-size: 14px;
+        font-family: "Hachi Maru Pop", serif;
+        font-weight: 400;
+        border: none;
+        margin-top: 10px;
+        text-transform: uppercase;
+
+        &::placeholder {
+            color: #fff;
+            font-size: 12px;
+            text-transform: uppercase;
+            opacity: 0.5;
+            // background-color: #030514;
+            padding-left: 3px;
+        }
+    }
+    button {
+        background-color: #030514;
+        color: #fff;
+        border: none;
+        border-radius: 16px;
+        width: 160px;
+        height: 58px;
+        font-family: "Rubik Iso", serif;
+        font-weight: 400; 
+        font-size: 20px;
+        cursor: pointer;
+    }
+}
+
+#welcome {
+    display: none;
+    font-size: 24px;
+    color: #fff;
+    text-transform: uppercase;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    position: absolute;
+    top: 0;
+    left: 35%;
+    cursor: default;
+    #happy {
+        animation-name: textup;
+        animation-duration: 4s;
+        text-align: center;
+        margin-top: 14px;
+        .animation_rainbow {
+            background: linear-gradient(to right, red, orange, yellow, green, cyan, blue, violet);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            -webkit-animation: rainbow 20s ease infinite;
+            animation: rainbow 10s ease infinite;
+        }
+    }
+}
+
+@-webkit-keyframes rainbow {
+    0% { background-position: 0% 50% }
+    50% { background-position: 100% 50% }
+    100% { background-position: 0% 50% }
+}
+   
+@keyframes rainbow {
+    0% { background-position: 0% 50% }
+    50% { background-position: 100% 50% }
+    100% { background-position: 0% 50% }
+}
+
+@keyframes textup {
+    from {
+        margin-bottom: 100%;
+        width: 300%;
+    }    
+
+    to {
+        margin-bottom: 0;
+        width: 100%;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.continue {
+    color: #030514;
+    background-color: #fff;
+    width: 184px;
+    height: 60px;
+    border-radius: 16px;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 2s;
+    cursor: pointer;
+}
+
+.continue:hover {
+    background-color: #ffffff5d;
+    color: #fff;
+}

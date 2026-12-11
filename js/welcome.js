@@ -10,5 +10,3 @@ function showMessage() {
         alert("Oh joke😂, enter your name!");
     }
 }
-
-const num = num;
